@@ -66,9 +66,6 @@ Extract the ZIP folder
 
 Open index.html in any modern web browser
 
-Option 2: Clone Repository
-bash
-git clone https://github.com/your-username/color-flipper.git
 cd color-flipper
 # Open index.html in browser
 Option 3: Online Usage
@@ -151,14 +148,6 @@ HTML5: Semantic structure and markup
 
 CSS3: Styling, animations, and responsive design
 
-JavaScript (ES6+): Core functionality and DOM manipulation
-
-Local Storage: Persistent color history
-
-Clipboard API: Copy color values to clipboard
-
-Font Awesome: Icons for enhanced UI
-
 🎯 Learning Outcomes
 This project helps developers master:
 
@@ -226,14 +215,3 @@ Follow consistent indentation (2 spaces)
 
 Test changes in multiple browsers
 
-📄 License
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-👤 Author
-Kalkidan Birhanr
-
-GitHub: @prokal
-
-LinkedIn: Your LinkedIn
-
-🌟 Acknowledgme
